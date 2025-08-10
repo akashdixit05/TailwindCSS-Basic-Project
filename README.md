@@ -24,8 +24,11 @@ project-root/
 └── README.md
 
 ## 📸 Screenshot
+![Alt text](start.png)
+![Alt text](second.png)
+![Alt text](footer.png)
 
-## Live Link
+
 
 📜 License
 This project is for educational purposes only and is not affiliated with PW Skills.
